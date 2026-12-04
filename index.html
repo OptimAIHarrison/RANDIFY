@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#7b3ff2">
+<title>Randify</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Randify">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito:wght@500;800&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><a href="#home" class="logo">Randify</a></header>
+<main id="app" aria-live="polite"></main>
+<nav>
+  <a href="#home" data-tab="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v9H4Z"/></svg>Cards</a>
+  <a href="#flip" data-tab="flip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h13v14M4 7h13v13H4Z"/></svg>Flip Pop</a>
+  <a href="#new" data-tab="new" class="plus" aria-label="New Facecard">+</a>
+  <a href="#games" data-tab="games"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16v10H4ZM8 11v4M6 13h4M15 12h.1M17 14h.1"/></svg>Games</a>
+  <a href="#match" data-tab="match"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20S4 15 4 9a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 6-8 11-8 11Z"/></svg>FaceMatch</a>
+</nav>
+<dialog id="sheet"></dialog>
+<div id="toast" role="status" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
